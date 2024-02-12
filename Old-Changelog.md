@@ -1,7 +1,8 @@
 # Обновления JaBa
 
 > [!IMPORTANT]
-> ЭТОТ ФАЙЛ БОЛЬШЕ НЕ БУДЕТ ОБНОВЛЯТЬСЯ, ИЩИТЕ СПИСОК БУДУЩИХ ИЗМЕНЕНИЙ [ЗДЕСЬ](https://blog.jababot.ru)
+> ЭТОТ ФАЙЛ БОЛЬШЕ НЕ БУДЕТ ОБНОВЛЯТЬСЯ, ИЩИТЕ СПИСОК БУДУЩИХ ИЗМЕНЕНИЙ [ЗДЕСЬ](https://blog.jababot.ru)!\
+> EVERYTHING HERE IS IN RUSSIAN, PLEASE USE TRANSLATOR IF YOU WANT TO READ THIS. NEW UPDATES ARE [HERE](https://blog.jababot.ru)!
 
 ## v4.4.0
 
