@@ -29,4 +29,3 @@ docker compose up --build
 ## Notes
 
 * No ports are exposed by default. If you need to access MongoDB from your host, uncomment the `ports` section in the `mongo` service.
-* If you require MongoDB authentication, set the `MONGO_INITDB_ROOT_USERNAME` and `MONGO_INITDB_ROOT_PASSWORD` environment variables in the compose file.
