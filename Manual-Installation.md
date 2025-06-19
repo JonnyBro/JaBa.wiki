@@ -1,5 +1,3 @@
-# Manual Installation
-
 > [!NOTE]
 > JaBa uses Discord's [emojis for applications](https://discord.com/developers/docs/resources/emoji#emoji-object-application-owned-emoji). You need to add your own emojis there.\
 > Emojis are not required for the bot to work!
