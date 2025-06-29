@@ -5,7 +5,7 @@
 ## Requirements
 
 - **Docker** and **Docker Compose** installed
-- amd64 CPU (arm is not supported for now)
+- amd64 CPU (ARM is not supported for now)
 
 ## Configuration
 
