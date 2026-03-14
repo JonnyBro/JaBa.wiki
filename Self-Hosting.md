@@ -2,5 +2,5 @@
 
 There are two ways to host JaBa: **manual installation** or using **Docker**.
 
-* [[Manual Installation]]
 * [[Docker]]
+* [[Manual Installation]]
