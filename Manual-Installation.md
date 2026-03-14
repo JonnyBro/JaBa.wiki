@@ -15,9 +15,8 @@ To host JaBa yourself, you'll need:
 
 ## Configuration
 
-1. Copy the sample configuration file `config.sample.json` to a new `config.json`.
-1. Open `config.json` and configure your bot.
-   - You can use `apiKeys` for anything that requires an API key, such as accessing certain services or APIs.
+1. Copy the sample configuration file `.env.example` to `.env`.
+1. Open `.env` and configure your bot.
 
 ## Production
 
