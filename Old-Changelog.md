@@ -1,5 +1,6 @@
 # Обновления JaBa
 
+> [!NOTE]
 > Old changelog from 3.0.0 to 4.4.0, only in Russian
 
 ## v4.4.0
